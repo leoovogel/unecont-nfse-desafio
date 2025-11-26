@@ -1,0 +1,6 @@
+@Nfse.Api_HostAddress = http://localhost:5197
+
+GET {{Nfse.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,138 @@
+########################
+# .NET / C# General
+########################
+
+
+
+# Build results
+bin/
+obj/
+out/
+artifacts/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Dependências restauradas
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+
+# Logs
+*.log
+logs/
+LogFiles/
+
+# Backup files
+*.bak
+*.orig
+*.tmp
+*.temp
+*~
+
+########################
+# Rider / ReSharper
+########################
+
+# Rider project settings
+.idea/
+.idea/*
+.idea/workspace.xml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+
+# Rider database indexes
+.idea/**/dataSources/
+.idea/**/dataSources.local/
+.idea/**/dataSources.remote/
+.idea/**/sqlDataSources.xml
+.idea/**/dataSources.ids
+.idea/**/dataSources/**
+
+# Rider plugin
+.ReSharper*/
+_JetBrains*/
+resharper.xml
+
+# Rider temp
+*.DotSettings.user
+**/*.DotSettings.user
+
+########################
+# Operating System
+########################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+########################
+# Docker / Containers
+########################
+
+# Docker files a serem ignorados
+docker-compose.override.yml
+docker-compose.*.yml
+**/docker-volume/
+
+# Local volumes e bind mounts
+data/
+volumes/
+mnt/
+
+########################
+# EditorConfig
+########################
+*.editorconfig
+
+########################
+# Entity Framework
+########################
+
+# EF tools & migrations artifacts
+*.efproj
+**/Migrations/*.Designer.cs
+**/Migrations/*Snapshot.cs
+
+########################
+# Other
+########################
+
+# Certificados / secrets
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json
+
+# Node (se existir frontend junto)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python cache (às vezes aparece)
+__pyc
